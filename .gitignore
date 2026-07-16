@@ -1,0 +1,24 @@
+# ─── Test çıktıları (üretilen dosyalar — asla commit edilmez) ───
+# content_test.py → tests/_test.js , render_test.py → tests/_render.js
+tests/_*.js
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# ─── macOS ───
+.DS_Store
+.AppleDouble
+._*
+
+# ─── Editör / araç ───
+.vscode/
+.idea/
+*.swp
+.claude/
+
+# ─── Log / geçici ───
+*.log
